@@ -1,0 +1,16 @@
+{
+  "firmware": "LUXAos-V4.00.STD.SP6.02",
+  "firmware_folder": "LUXAos-V4.00.STD.SP6.02",
+  "source_host": "10.10.2.164",
+  "captured_at": "2026-07-29T13:21:43+00:00",
+  "captured_by": "maher.sairawan",
+  "api_user": "Bosch",
+  "generator": "ToolInfo/capture_baseline.py",
+  "baseline_sections": 7,
+  "restore_files": [
+    "mode.lxmod",
+    "modules.lxplc",
+    "scanner.lxscan",
+    "openprtcl.lxop"
+  ]
+}
