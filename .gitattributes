@@ -1,0 +1,6 @@
+*.json    text diff eol=lf
+*.lxcfg   binary
+*.lxmod   binary
+*.lxplc   binary
+*.lxscan  binary
+*.lxop    binary
