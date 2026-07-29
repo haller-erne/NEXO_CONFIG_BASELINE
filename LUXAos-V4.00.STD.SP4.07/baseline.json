@@ -1,10 +1,4 @@
 {
-  "meta": {
-    "generated": "2026-07-29",
-    "source": "10.10.2.164",
-    "firmware": "LUXAos-V4.00.STD.SP4.07",
-    "generator": "ToolInfo/capture_baseline.py"
-  },
   "sections": {
     "openprotocol": {
       "response_timeout_sek": 10,
