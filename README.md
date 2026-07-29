@@ -32,12 +32,14 @@ Firmware folder name: `LUXAos-V4.00.STD.SP4.07` (flat, no generation prefix).
 
 ## Capturing a new baseline
 
-From the main OGS workspace:
+Use the private tooling repo `forge.he-int.de/maher.sairawan/nexo-config-tools`:
 
-    python ToolInfo/capture_baseline.py --host <tool-ip> --user <u> --password <p> --out <this-repo-clone>
+    python capture_baseline.py --host <tool-ip> --user <u> --password <p> --out <this-repo-clone>
 
 Credentials: SP4 and older `Bosch`/`Robert`; SP5 onwards `Admin`/`Admin`.
 The capture is read-only against the tool (login + GET exports only).
+The capture script is kept private (it encodes the REST routes and credential
+conventions); this repo holds only the resulting data.
 
 ## Consuming
 
