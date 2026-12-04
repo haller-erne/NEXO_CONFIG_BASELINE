@@ -1,0 +1,16 @@
+{
+  "firmware": "V4.01.STD.Release.02",
+  "firmware_folder": "Firmware-V4.01.STD.Release.02",
+  "source_host": "10.10.2.164",
+  "captured_at": "2026-12-04T15:24:04+03:00",
+  "captured_by": "maher.sairawan",
+  "api_user": "Bosch",
+  "generator": "ToolInfo/capture_baseline.py",
+  "baseline_sections": 7,
+  "restore_files": [
+    "mode.lxmod",
+    "modules.lxplc",
+    "scanner.lxscan",
+    "openprtcl.lxop"
+  ]
+}
