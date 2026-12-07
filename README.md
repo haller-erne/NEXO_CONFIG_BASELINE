@@ -6,7 +6,10 @@ NEXO configuration baseline packages, one folder per firmware version.
 
 - **baseline** — the diffable JSON comparison document (`baseline.json`).
 - **restore set** — the granular official-API files for upload/restore (`.lx*`).
-- **baseline package** — one firmware folder containing both, plus `meta.json`.
+- **full snapshot** — the whole-tool `.lxcfg` export (`restore/full.lxcfg`):
+  DR-only, encrypted/timestamped → undiffable, not panel-consumable. Restore
+  via the official `zip-info` → `import-selection` route (subset-selectable).
+- **baseline package** — one firmware folder containing all of the above, plus `meta.json`.
 
 ## Layout
 
@@ -19,14 +22,19 @@ NEXO configuration baseline packages, one folder per firmware version.
         modules.lxplc    PLC table
         scanner.lxscan   scanner config
         openprtcl.lxop   OpenProtocol config
+        full.lxcfg       full-tool snapshot - DR-only sidecar (see Notes)
 ```
 
 Notes:
 
 - Provenance lives **only** in `meta.json`; `baseline.json` carries no embedded meta.
 - Restore files use **generic names** (no date/host) so re-captures diff cleanly.
-- The full `.lxcfg` snapshot is **not** stored (encrypted/timestamped → undiffable,
-  script-only, unused by the panel).
+- The full `.lxcfg` snapshot (`restore/full.lxcfg`) **is** stored, as a DR-only
+  sidecar: whole-tool restore via the official `/api/setting/cfg/zip-info` →
+  `/api/setting/cfg/import-selection` route (subset-selectable via excludeList).
+  It is encrypted/timestamped → undiffable and NOT panel-consumable; the panel
+  keeps using `baseline.json` and the 4 granular restore files. Packages
+  captured before this convention gain `full.lxcfg` at their next re-capture.
 
 Firmware folder name: `LUXAos-V4.00.STD.SP4.07` (flat, no generation prefix).
 
